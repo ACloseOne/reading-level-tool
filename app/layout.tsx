@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Link from "next/link";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -48,6 +49,7 @@ export default function RootLayout({
 
           <main className="animate-page-fade mx-auto w-full max-w-7xl px-6 pb-12 sm:px-8">{children}</main>
         </div>
+        <Analytics />
       </body>
     </html>
   );
